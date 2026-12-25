@@ -332,22 +332,6 @@ def prox_cor_chao():
     idx_cor_chao += 1
     return cor
 
-
-#def mostrar_mensagem(texto, cor_borda="#fbbf24"):
-#    global timer_msg
-#    t_msg.clear()
-#    largura = max(240, len(texto) * 9 + 36)
-#    cx = -105
-#    retangulo(t_msg, cx - largura / 2, 315, largura, 54, "#0f172a", cor_borda)
-#    t_msg.penup()
-#    t_msg.goto(cx, 330)
-#    t_msg.pencolor("#f8fafc")
-#    t_msg.write(texto, align="center", font=("DejaVu Sans", 12, "bold"))
-#    tela.update()
-
-#    timer_msg += 1
-#    token = timer_msg
-
     def limpar():
         if token == timer_msg:
             t_msg.clear()
