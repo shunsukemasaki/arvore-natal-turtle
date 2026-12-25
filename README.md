@@ -8,3 +8,5 @@ Requer Python 3 (com suporte ao `tkinter`/`turtle` instalado no sistema):
 
 ```bash
 python3 arvore_natal.py
+
+![Screenshoot](screenshoot.png)
